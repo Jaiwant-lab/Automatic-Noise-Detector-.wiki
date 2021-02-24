@@ -1,4 +1,4 @@
 # Overview
 ### [Home](Home)
-### [Project Detail](Project Detail)
+### [Project Details](Project Details)
 ### [Conclusion](Conclusion)
